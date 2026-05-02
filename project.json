@@ -1,0 +1,25 @@
+{
+  "overview": "Amazon-style e-commerce app with product discovery, smart filtering, full cart management, and mock authentication. Built with React, Redux, and Tailwind CSS.",
+  "features": [
+    "Product listing grid with search, category & price filters",
+    "Sorting by price (low to high / high to low)",
+    "Paginated product browsing",
+    "Product details page with add-to-cart",
+    "Cart with add, remove, and quantity update",
+    "Mock login & registration with localStorage",
+    "Dark mode toggle with persistence",
+    "Lazy loading and memoization for performance",
+    "Error handling with UI fallback states"
+  ],
+  "category": "e-commerce",
+  "tags": [
+    "ecommerce",
+    "react",
+    "redux",
+    "tailwind",
+    "shopping",
+    "cart",
+    "amazon-style"
+  ],
+  "last_updated": "2026-05-02T14:06:20.354Z"
+}
